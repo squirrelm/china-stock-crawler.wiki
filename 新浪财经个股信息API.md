@@ -1,6 +1,6 @@
 # 新浪财经个股信息API
 
-## 链接
+## 链接形式
 
 ```
 http://hq.sinajs.cn/list=参数
